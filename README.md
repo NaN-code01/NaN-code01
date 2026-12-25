@@ -13,7 +13,7 @@
 ###
 
 <div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=NaN-code01.NaN-code01&"  />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=NaN-yz.NaN-yz&"  />
 </div>
 
 ###
@@ -41,7 +41,7 @@
 ###
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=NaN-code01&locale=en&mode=daily&theme=tokyonight&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
+  <img src="https://streak-stats.demolab.com?user=NaN-yz&locale=en&mode=daily&theme=tokyonight&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
 </div>
 
 ###
@@ -49,9 +49,9 @@
 ---
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NaN-code01/NaN-code01/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NaN-code01/NaN-code01/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/NaN-code01/NaN-code01/output/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NaN-yz/NaN-yz/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NaN-yz/NaN-yz/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/NaN-code01/NaN-yz/output/pacman-contribution-graph.svg">
 </picture>
 
 ###
